@@ -1,0 +1,35 @@
+name: Community issue assistant
+on:
+  issues:
+    types: [opened]
+permissions:
+  issues: write
+  contents: read
+jobs:
+  acknowledge:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Welcome and explain review
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const issue = context.payload.issue;
+            const labels = (issue.labels || []).map(label => label.name);
+            const kind = labels.includes('early-access') ? 'early access request' :
+              labels.includes('bug') ? 'bug report' :
+              labels.includes('enhancement') ? 'feature suggestion' : 'issue';
+            const body = [
+              '👋 Thanks for opening this ' + kind + '!',
+              '',
+              '🤖 **OS Creator Studio bot:** your submission was received and added to the project queue.',
+              '',
+              'A maintainer will review it and respond here. This automated message does not grant early access, approve changes, or replace maintainer review.',
+              '',
+              'Please do not post passwords, API keys, access tokens, or other private information.'
+            ].join('\n');
+            await github.rest.issues.createComment({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              issue_number: issue.number,
+              body
+            });

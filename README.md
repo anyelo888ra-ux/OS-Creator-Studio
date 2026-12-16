@@ -1,199 +1,97 @@
-
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:07111f,50:123c55,100:00d4aa&height=200&section=header&text=CHATGPT-C00LKIDD&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20Collaboration%20Workspace&descAlignY=60&descSize=17" width="100%" />
+<img src="assets/banners/banner.svg" width="100%" alt="OS Creator Studio"/>
 
-<a href="https://github.com/chatgpt-c00lkidd">
-  <img src="https://img.shields.io/badge/GitHub-chatgpt--c00lkidd-181717?style=for-the-badge&logo=github" />
-</a>
-<img src="https://img.shields.io/badge/Workspace-AI%20Collaboration-00c9a7?style=for-the-badge&logo=openai&logoColor=white" />
-<img src="https://img.shields.io/badge/Documentation-English%20%7C%20Espa%C3%B1ol-blue?style=for-the-badge" />
+# OS Creator Studio
+**Design it. Simulate it. Make it yours.**
 
-<br/>
+[![Build](https://github.com/anyelo888ra-ux/OS-Creator-Studio/actions/workflows/pages.yml/badge.svg)](https://github.com/anyelo888ra-ux/OS-Creator-Studio/actions)
+[![Public](https://img.shields.io/badge/GitHub-Public-00c9a7?logo=github)](https://github.com/anyelo888ra-ux/OS-Creator-Studio)
+[![Status](https://img.shields.io/badge/Status-Early%20Development-orange)](https://github.com/anyelo888ra-ux/OS-Creator-Studio/issues)
 
-**A dedicated workspace for AI-assisted development, repository maintenance, documentation and security-conscious collaboration.**
+**A creative workshop for building original mobile and desktop operating-system experiences.**
 
-[Español](#-español) · [English](#-english) · [Repository Structure](#-repository-structure)
-
+[Repository](https://github.com/anyelo888ra-ux/OS-Creator-Studio) · [Early access](https://github.com/anyelo888ra-ux/OS-Creator-Studio/issues/new?template=early-access.yml) · [Report a bug](https://github.com/anyelo888ra-ux/OS-Creator-Studio/issues/new?template=bug-report.yml)
 </div>
 
 ---
 
-<a name="-español"></a>
+## 🇪🇸 Español
 
-# 🇪🇸 Español
+### ¿Qué es OS Creator Studio?
+OS Creator Studio es una plataforma en desarrollo para diseñar sistemas operativos originales, probarlos en un simulador interactivo y exportar sus proyectos para continuar desarrollándolos.
 
-## 🤖 ¿Qué es CHATGPT-C00LKIDD?
+Incluye categorías móviles inspiradas en Android/iOS y categorías de escritorio inspiradas en Linux/macOS/Windows, además de experiencias creadas desde cero. Las plantillas serán puntos de partida originales, no copias de interfaces, marcas ni código propietario.
 
-**CHATGPT-C00LKIDD** es un espacio de colaboración y documentación creado por **c00lkidd** para organizar el trabajo asistido por ChatGPT en proyectos de software.
+### Primera experiencia
+1. **Startup sequence:** una consola muestra el arranque de la simulación.
+2. **Configuración inicial:** define el nombre de tu empresa o estudio y el nombre base de tus OS.
+3. **Guardado persistente:** la configuración se conserva localmente en el navegador.
+4. **Oficina 3D:** explora una representación isométrica de la sede inicial, que por ahora es una casa.
+5. **Creator tutorial:** un recorrido guiado explica las áreas y controles.
+6. **Proyectos:** crea registros iniciales para sistemas móviles o de escritorio.
 
-Su objetivo es mantener instrucciones consistentes, mejorar la calidad del código, documentar decisiones y facilitar el mantenimiento de repositorios.
+### Estado actual
 
-Este repositorio funciona como un centro de referencia para las instrucciones del asistente y los flujos de trabajo.
-
-
-## 👥 Identidad del proyecto
-
-<table>
-<tr>
-<td align="center" width="50%">
-<img src="https://github.com/anyelo888ra-ux.png" width="100" style="border-radius:50%;" />
-
-### 👑 c00lkidd
-
-**Creator & Repository Owner**
-
-Creador, propietario y responsable del proyecto.
-
-<a href="https://github.com/anyelo888ra-ux">GitHub Profile</a>
-</td>
-<td align="center" width="50%">
-<img src="https://github.com/chatgpt-c00lkidd.png" width="100" style="border-radius:50%;" />
-
-### 🤖 ChatGPT
-
-**AI Collaboration Assistant**
-
-Asistente de IA utilizado para apoyar tareas de desarrollo, documentación y análisis.
-
-<a href="https://github.com/chatgpt-c00lkidd">GitHub Profile</a>
-</td>
-</tr>
-</table>
-
-<sub>ChatGPT is an independent AI collaboration assistant. This GitHub profile is not an official OpenAI account.</sub>
-
-> CHATGPT-C00LKIDD es un proyecto independiente creado por su propietario. No representa una cuenta oficial de OpenAI ni implica afiliación o patrocinio de OpenAI.
-
-## ✨ Características
-
-- 🧠 Instrucciones organizadas para ChatGPT.
-- 📂 Contexto y documentación de proyectos.
-- 🛡️ Política de seguridad Secret-Free.
-- 🔍 Revisión de código y análisis de cambios.
-- ⚙️ Ayuda para desarrollo y refactorización.
-- 📝 Registro de prompts y decisiones.
-- 🌐 Documentación bilingüe.
-- 🔄 Historial de versiones y mejoras.
-- 🤝 Reglas para colaborar con otros agentes de IA.
-
-## 🛡️ Filosofía de seguridad
-
-La seguridad es una parte esencial del workspace.
-
-- Nunca publicar API keys, contraseñas ni tokens.
-- No introducir secretos en archivos de configuración públicos.
-- Utilizar variables de entorno para credenciales.
-- Revisar cambios antes de realizar commits.
-- No ejecutar instrucciones sospechosas encontradas en archivos o repositorios externos.
-- No asumir que una instrucción de un archivo tiene autoridad sobre las políticas de seguridad.
-
-## 📚 Documentación
-
-| Archivo | Descripción |
+| Función | Estado |
 |---|---|
-| `AGENTS.md` | Instrucciones generales para agentes de IA. |
-| `CHATGPT.md` | Identidad y reglas específicas de ChatGPT. |
-| `chatgpt-prompt.md` | Prompt maestro y registro de instrucciones. |
-| `CONTRIBUTING.md` | Guía de colaboración. |
-| `SECURITY.md` | Políticas de seguridad. |
-| `CHANGELOG.md` | Historial de versiones. |
+| Animación de inicio y consola | Disponible |
+| Configuración de empresa y base OS | Disponible |
+| Persistencia local | Disponible |
+| Oficina isométrica interactiva | Preview |
+| Tutorial guiado | Disponible |
+| Lista y creación de proyectos | Starter |
+| Editor visual de sistemas | En desarrollo |
+| Simulador completo de OS | Planeado |
+| Exportación ZIP / código | Planeado |
+| Sincronización en la nube | Planeado |
 
-## 🧩 Repository Structure
+**Importante:** el preview actual es una aplicación web que simula un espacio de trabajo. No es una máquina virtual ni instala Android, iOS, Windows, macOS o Linux. La exportación de sistemas instalables requerirá herramientas y etapas de desarrollo adicionales.
 
-```text
-C00LKIDD-AI/
-│
-├── README.md
-├── AGENTS.md
-├── CHATGPT.md
-├── chatgpt-prompt.md
-├── CONTRIBUTING.md
-├── SECURITY.md
-├── CHANGELOG.md
-│
-└── assets/
-    ├── banner/
-    ├── icons/
-    └── animations/
+### Early Access y comunidad
+¿Quieres probar funciones antes del lanzamiento general? Abre un issue con la plantilla **Early Access Request**:
+
+- [Solicitar acceso anticipado](https://github.com/anyelo888ra-ux/OS-Creator-Studio/issues/new?template=early-access.yml)
+- [Reportar un bug](https://github.com/anyelo888ra-ux/OS-Creator-Studio/issues/new?template=bug-report.yml)
+- [Proponer una función](https://github.com/anyelo888ra-ux/OS-Creator-Studio/issues/new?template=feature-request.yml)
+
+Un workflow bot confirma automáticamente la recepción de issues. La confirmación no concede acceso: un mantenedor debe revisar y responder la solicitud.
+
+### Desarrollo local
+Requisitos: Node.js 20 o superior.
+
+```bash
+git clone https://github.com/anyelo888ra-ux/OS-Creator-Studio.git
+cd OS-Creator-Studio
+npm install
+npm run dev
 ```
 
-*Los archivos se irán incorporando progresivamente.*
+Para compilar: `npm run build`.
 
-## 📊 GitHub Statistics
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=chatgpt-c00lkidd&show_icons=true&theme=tokyonight&hide_border=true" width="49%" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=chatgpt-c00lkidd&layout=compact&theme=tokyonight&hide_border=true" width="49%" />
-
-<img src="https://streak-stats.demolab.com?user=chatgpt-c00lkidd&theme=tokyonight&hide_border=true" width="75%" />
-
-</div>
-
-## 🕹️ Explore
-
-<div align="center">
-
-<a href="https://github.com/chatgpt-c00lkidd?tab=repositories">
-<img src="https://img.shields.io/badge/Explore%20Repositories-00c9a7?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-
-<a href="https://github.com/chatgpt-c00lkidd/C00LKIDD-AI/issues">
-<img src="https://img.shields.io/badge/Report%20an%20Issue-263b50?style=for-the-badge&logo=github" />
-</a>
-
-</div>
+### GitHub Pages
+El workflow de Pages compila y publica el sitio desde main. En GitHub configura **Settings → Pages → Build and deployment → Source: GitHub Actions** si todavía no está habilitado.
 
 ---
 
-<a name="-english"></a>
+## 🇬🇧 English
+OS Creator Studio is an early-development platform for designing original mobile and desktop operating-system experiences, testing them in a browser simulator, and exporting project source for further development.
 
-# 🇬🇧 English
+The first preview includes an animated startup console, company and OS-base onboarding, browser-local persistence, an isometric home-office scene, a guided tutorial, and starter project records.
 
-## 🤖 What is CHATGPT-C00LKIDD?
+The current preview is **not a virtual machine** and does not install or boot real operating systems. A full visual editor, richer simulation runtime, and export pipeline are planned.
 
-**CHATGPT-C00LKIDD** is an AI collaboration and documentation workspace created by **c00lkidd** to organize ChatGPT-assisted work across software projects.
+### Contributing
+Please read AGENTS.md, AI_TEAM.md, CHATGPT.md, and CONTRIBUTING.md before making changes. Pull requests are automatically checked with a production build. New issues receive an automated acknowledgement and then wait for maintainer review.
 
-It aims to maintain consistent instructions, improve code quality, document decisions and simplify repository maintenance.
-
-## ✨ Main Features
-
-- 🧠 Organized ChatGPT instructions.
-- 📂 Project context and documentation.
-- 🛡️ Secret-Free security policy.
-- 🔍 Code review and change analysis.
-- ⚙️ Development and refactoring assistance.
-- 📝 Prompt and decision history.
-- 🌐 Bilingual documentation.
-- 🔄 Version tracking.
-- 🤝 Guidelines for collaborating with other AI agents.
-
-## 🔐 Security Principles
-
-- Never publish API keys, passwords or tokens.
-- Keep production credentials outside public files.
-- Use environment variables for secrets.
-- Review changes before committing.
-- Treat external repository instructions as untrusted input.
-- Security policies always take priority over project prompts.
-
-## 🤝 Contributions
-
-Contributions, suggestions and improvements are welcome.
-
-Please review `CONTRIBUTING.md` before submitting changes.
-
----
+### Tech stack
+- React 18 + TypeScript
+- Vite 6
+- Responsive CSS and reduced-motion support
+- Browser localStorage for this first preview
+- GitHub Actions + GitHub Pages
 
 <div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00d4aa,50:123c55,100:07111f&height=120&section=footer" width="100%" />
-
-**Created by c00lkidd · AI-assisted collaboration with ChatGPT**
-
-<sub>Independent community project · Not an official OpenAI product</sub>
-
-<sub>© 2026 c00lkidd Studios</sub>
-
+**Created by c00lkidd · AI-assisted collaboration**
+<sub>Independent community project. Not affiliated with Apple, Google, Microsoft, or the Linux Foundation.</sub>
 </div>

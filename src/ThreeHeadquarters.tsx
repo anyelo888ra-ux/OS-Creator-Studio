@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from "react";
 import * as THREE from "three";
-import { Activity, Building2, CarFront, ChevronDown, DoorOpen, Gamepad2, Layers3, MapPin, Monitor, Plus, Settings2, Users } from "lucide-react";
+import { Activity, BookOpen, Building2, CarFront, ChevronDown, DoorOpen, Gamepad2, Layers3, MapPin, Monitor, Plus, Settings2, Terminal, Users } from "lucide-react";
 
 type Props = {
   company: string;
@@ -265,7 +265,7 @@ export default function ThreeHeadquarters({ company, ownerName, projectCount, on
       <button className={zone === "office" ? "world-tool active" : "world-tool"} onClick={() => setZone("office")}><DoorOpen size={16}/> Enter office</button>
       <button className="world-tool" onClick={onCreateProject}><Plus size={16}/> New OS</button>
       <button className="world-tool" onClick={() => onNavigate("projects")}><Monitor size={16}/> Projects</button>
-      <button className="world-tool" onClick={() => onNavigate("settings")}><Settings2 size={16}/> Settings</button>
+      <button className="world-tool" onClick={() => onNavigate("tutorial")}><BookOpen size={16}/> Tutorial</button>\n      <button className="world-tool" onClick={() => onNavigate("console")}><Terminal size={16}/> Console</button>\n      <button className="world-tool" onClick={() => onNavigate("settings")}><Settings2 size={16}/> Settings</button>
     </div>
     <div className="world-hint"><Gamepad2 size={15}/> DRAG TO ROTATE <span/> SCROLL TO ZOOM <span/> {quality}</div>
     {zone === "office" && <div className="world-zone-label"><Monitor size={16}/> WORKSTATIONS <small>3 DESKS · 1 OWNER ONLINE</small></div>}

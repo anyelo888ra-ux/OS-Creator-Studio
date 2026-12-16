@@ -31,7 +31,7 @@ The intended first-run flow is:
 3. **Company setup:** ask for a studio/company name. Provide a sensible default.
 4. **OS base setup:** ask for a default base name used when creating future OS projects.
 5. **Persistence:** save setup and project data between visits. In this milestone, browser-local persistence is acceptable and must be clearly disclosed as device/browser-specific.
-6. **Headquarters:** enter an interactive, 3D-inspired map. The first location is a home office/house; future rooms and buildings can be added later.
+6. **Headquarters:** enter a real-time Three.js/WebGL 3D world, not a CSS illustration or ordinary dashboard. The first location is a house in a neighborhood with a visible sky, road, trees and moving cars. The house has an interior office with desks, computers, monitors and exactly one starting character: the owner. The HUD sits over the 3D world. Users can rotate the camera by dragging and zoom with the wheel. Future rooms, buildings and staff can be added later.
 7. **Creator tutorial:** provide a guided, skippable walkthrough with working navigation and controls.
 8. **Workspace tools:** office, OS projects, tutorial, console and settings must be navigable.
 9. **Development notice:** clearly state which capabilities are unfinished and link to GitHub issue templates for early access, bug reports and feature requests.
@@ -43,7 +43,7 @@ The current code already contains a starter implementation of this flow. Inspect
 - Startup animation and loading transition.
 - Company and default OS-base onboarding.
 - Persistent local workspace settings and project list.
-- Home-office headquarters scene with clickable destinations.
+- Real Three.js home headquarters with outdoor neighborhood, moving cars, explorable office interior, owner character, and camera controls.
 - Guided creator tutorial.
 - Starter project creation for mobile and desktop families.
 - Console view of saved workspace data.
@@ -75,7 +75,7 @@ Do not silently jump to later phases or claim planned features are already imple
 - Deep navy surfaces, turquoise/teal accents, subtle borders and restrained glow.
 - Polished, professional creative-software feel rather than a generic admin dashboard.
 - Use clear hierarchy, comfortable spacing, useful empty states and meaningful button states.
-- The office should feel like a small explorable headquarters, not a static illustration. Add interactions only when they have clear behavior.
+- The office is a real-time 3D game-like world and must remain the primary full-screen experience. Do not turn it into a conventional dashboard with a decorative map. Keep the HUD compact and overlaid on the world. The outside and indoor office must be distinct 3D scenes.
 - Responsive desktop and mobile layouts.
 - Respect `prefers-reduced-motion`; provide visible focus states and semantic controls.
 - Avoid emoji as primary interface icons; use the existing Lucide icon set.
@@ -93,7 +93,7 @@ Do not silently jump to later phases or claim planned features are already imple
 - Make every visible button, link, toggle and navigation item perform its advertised action. Do not leave decorative controls that look functional.
 - Keep external links explicit and safe; use `rel="noreferrer"` with new tabs.
 - Keep GitHub Pages paths compatible with the configured Vite base path.
-- Do not introduce Three.js, a backend, authentication, analytics, or other large dependencies without approval and a clear reason.
+- Three.js is now an approved core dependency for the headquarters world. Do not replace the actual WebGL scene with CSS transforms or a static image. Do not add other large dependencies, a backend, authentication or analytics without approval.
 
 ## 7. Collaboration and Git rules
 - Repository: `anyelo888ra-ux/OS-Creator-Studio`.

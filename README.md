@@ -27,7 +27,7 @@ Incluye categorías móviles inspiradas en Android/iOS y categorías de escritor
 1. **Startup sequence:** una consola muestra el arranque de la simulación.
 2. **Configuración inicial:** define el nombre de tu empresa o estudio y el nombre base de tus OS.
 3. **Guardado persistente:** la configuración se conserva localmente en el navegador.
-4. **Oficina 3D:** explora una representación isométrica de la sede inicial, que por ahora es una casa.
+4. **Sede 3D en tiempo real:** explora una casa construida con geometría 3D WebGL/Three.js. Gira la cámara con el ratón, acerca o aleja la vista y entra en la oficina.
 5. **Creator tutorial:** un recorrido guiado explica las áreas y controles.
 6. **Proyectos:** crea registros iniciales para sistemas móviles o de escritorio.
 
@@ -38,7 +38,7 @@ Incluye categorías móviles inspiradas en Android/iOS y categorías de escritor
 | Animación de inicio y consola | Disponible |
 | Configuración de empresa y base OS | Disponible |
 | Persistencia local | Disponible |
-| Oficina isométrica interactiva | Preview |
+| Mundo 3D WebGL con casa, cielo, carretera y coches | Preview |\n| Interior de oficina 3D con escritorios, monitores y owner | Preview |\n| Cámara 3D: rotación y zoom | Disponible |
 | Tutorial guiado | Disponible |
 | Lista y creación de proyectos | Starter |
 | Editor visual de sistemas | En desarrollo |
@@ -46,7 +46,7 @@ Incluye categorías móviles inspiradas en Android/iOS y categorías de escritor
 | Exportación ZIP / código | Planeado |
 | Sincronización en la nube | Planeado |
 
-**Importante:** el preview actual es una aplicación web que simula un espacio de trabajo. No es una máquina virtual ni instala Android, iOS, Windows, macOS o Linux. La exportación de sistemas instalables requerirá herramientas y etapas de desarrollo adicionales.
+**Importante:** el preview actual es una simulación 3D interactiva ejecutada en el navegador mediante WebGL; no es una máquina virtual. No es una máquina virtual ni instala Android, iOS, Windows, macOS o Linux. La exportación de sistemas instalables requerirá herramientas y etapas de desarrollo adicionales.
 
 ### Early Access y comunidad
 ¿Quieres probar funciones antes del lanzamiento general? Abre un issue con la plantilla **Early Access Request**:
@@ -77,7 +77,7 @@ El workflow de Pages compila y publica el sitio desde main. En GitHub configura 
 ## 🇬🇧 English
 OS Creator Studio is an early-development platform for designing original mobile and desktop operating-system experiences, testing them in a browser simulator, and exporting project source for further development.
 
-The first preview includes an animated startup console, company and OS-base onboarding, browser-local persistence, an isometric home-office scene, a guided tutorial, and starter project records.
+The first preview includes an animated startup console, company and OS-base onboarding, browser-local persistence, a real-time Three.js home-office world with an outdoor neighborhood, moving cars, and an explorable office interior, a guided tutorial, and starter project records.
 
 The current preview is **not a virtual machine** and does not install or boot real operating systems. A full visual editor, richer simulation runtime, and export pipeline are planned.
 
@@ -87,7 +87,7 @@ Please read AGENTS.md, AI_TEAM.md, CHATGPT.md, and CONTRIBUTING.md before making
 ### Tech stack
 - React 18 + TypeScript
 - Vite 6
-- Responsive CSS and reduced-motion support
+- Three.js WebGL scene for the explorable headquarters\n- Responsive CSS and reduced-motion support
 - Browser localStorage for this first preview
 - GitHub Actions + GitHub Pages
 

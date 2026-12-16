@@ -103,10 +103,10 @@ function buildWorld(scene: THREE.Scene, interior: boolean, cars: THREE.Group[]) 
     roof.castShadow = true;
     world.add(roof);
     for (const x of [-3.8, 3.8]) {
-      box(world, [1.65, 1.55, 0.18], [x, 1.95, -2.28], "#75c8d0", { roughness: 0.2, emissive: "#235b69", emissiveIntensity: 0.2 });
-      box(world, [1.8, 0.13, 0.24], [x, 1.95, -2.4], "#f3e5c7");
+      box(world, [1.65, 1.55, 0.18], [x, 1.95, 6.32], "#75c8d0", { roughness: 0.2, emissive: "#235b69", emissiveIntensity: 0.2 });
+      box(world, [1.8, 0.13, 0.24], [x, 1.95, 6.43], "#f3e5c7");
     }
-    box(world, [1.55, 2.3, 0.2], [0, 1.25, -2.35], "#654739");
+    box(world, [1.55, 2.3, 0.2], [0, 1.25, 6.38], "#654739");
     for (const x of [-11, 11, -16, 16]) addTree(scene, x, x % 2 ? -3 : 8);
     const path = new THREE.Mesh(new THREE.PlaneGeometry(3.5, 10), material("#c8b995"));
     path.rotation.x = -Math.PI / 2;

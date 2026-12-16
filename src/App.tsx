@@ -10,8 +10,51 @@ const initialProjects: Project[] = [
   { id: 2, name: "PocketOS", family: "Mobile", template: "Mobile minimal", updated: "Starter project" }
 ];
 
-function readSaved() {
-  try { return JSON.parse(localStorage.getItem(STORAGE_KEY) || "null"); } catch { return null; }
+type SavedWorkspace = { setup: Setup; projects: Project[]; tutorialDone: boolean };
+
+function isProject(value: unknown): value is Project {
+  if (!value || typeof value !== "object") return false;
+  const item = value as Record<string, unknown>;
+  return typeof item.id === "number" &&
+    typeof item.name === "string" &&
+    typeof item.family === "string" &&
+    typeof item.template === "string" &&
+    typeof item.updated === "string";
+}
+
+function readSaved(): SavedWorkspace | null {
+  try {
+    const raw = localStorage.getItem(STORAGE_KEY);
+    if (!raw) return null;
+    const parsed: unknown = JSON.parse(raw);
+    if (!parsed || typeof parsed !== "object") return null;
+
+    const record = parsed as Record<string, unknown>;
+    const rawSetup = record.setup && typeof record.setup === "object"
+      ? record.setup as Record<string, unknown>
+      : {};
+    const setup: Setup = {
+      company: typeof rawSetup.company === "string" && rawSetup.company.trim()
+        ? rawSetup.company
+        : defaultSetup.company,
+      baseName: typeof rawSetup.baseName === "string" && rawSetup.baseName.trim()
+        ? rawSetup.baseName
+        : defaultSetup.baseName,
+      completed: rawSetup.completed === true
+    };
+    const projects = Array.isArray(record.projects)
+      ? record.projects.filter(isProject)
+      : initialProjects;
+
+    return {
+      setup,
+      projects,
+      tutorialDone: record.tutorialDone === true
+    };
+  } catch {
+    // A damaged or blocked localStorage entry must never prevent the studio from opening.
+    return null;
+  }
 }
 
 export default function App() {
@@ -25,7 +68,7 @@ export default function App() {
   const [tutorialOpen, setTutorialOpen] = useState(saved?.tutorialDone !== true);
   const [tutorialStep, setTutorialStep] = useState(0);
   const [showCreate, setShowCreate] = useState(false);
-  const [newName, setNewName] = useState("My New OS");
+  const [newName, setNewName] = useState(`${saved?.setup?.baseName || defaultSetup.baseName} Project`);
   const [newFamily, setNewFamily] = useState("Desktop");
   const [terminalLines, setTerminalLines] = useState<string[]>(["OSC BIOS v0.1.0", "Initializing virtual workspace...", "Checking local project storage..."]);
 
@@ -36,7 +79,16 @@ export default function App() {
   }, []);
 
   useEffect(() => {
-    localStorage.setItem(STORAGE_KEY, JSON.stringify({ setup, projects, tutorialDone: !tutorialOpen }));
+    try {
+      localStorage.setItem(STORAGE_KEY, JSON.stringify({
+        schemaVersion: 1,
+        setup,
+        projects,
+        tutorialDone: !tutorialOpen
+      }));
+    } catch {
+      // Keep the current session usable if browser storage is unavailable or full.
+    }
   }, [setup, projects, tutorialOpen]);
 
   useEffect(() => {
@@ -58,7 +110,16 @@ export default function App() {
   };
 
   const createProject = () => {
-    const project: Project = { id: Date.now(), name: newName.trim() || "Untitled OS", family: newFamily, template: newFamily === "Mobile" ? "Mobile starter" : "Desktop starter", updated: "Just created" };
+    const projectNumber = projects.length + 1;
+    const project: Project = {
+      id: Date.now(),
+      name: newName.trim() || `${setup.baseName} ${projectNumber}`,
+      family: newFamily,
+      template: newFamily === "Mobile"
+        ? `${setup.baseName} Mobile starter`
+        : `${setup.baseName} Desktop starter`,
+      updated: "Just created"
+    };
     setProjects(prev => [project, ...prev]);
     setShowCreate(false);
     setActive("projects");

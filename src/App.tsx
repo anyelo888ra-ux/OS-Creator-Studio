@@ -1,4 +1,5 @@
 import { useEffect, useMemo, useState } from "react";
+import ThreeHeadquarters from "./ThreeHeadquarters";
 import { Activity, ArrowRight, Bell, BookOpen, Box, Check, ChevronRight, Command, Cpu, Gamepad2, Github, Home, Laptop, Layers3, Monitor, Plus, Settings2, ShieldCheck, Smartphone, Sparkles, Terminal, X } from "lucide-react";
 
 type Setup = { company: string; baseName: string; completed: boolean };
@@ -169,7 +170,8 @@ export default function App() {
     </div>
   </main>;
 
-  return <div className="studio-shell">
+  return <div className={active === "office" ? "studio-shell immersive-shell" : "studio-shell"}>
+    {active === "office" && <ThreeHeadquarters company={setup.company} ownerName="Owner" projectCount={projects.length} onCreateProject={() => setShowCreate(true)} onNavigate={setActive} />}
     <aside className="sidebar">
       <div className="side-brand"><div className="brand-mark"><Command size={21}/></div><div><b>OS CREATOR</b><small>STUDIO <span>PREVIEW</span></small></div></div>
       <div className="workspace-switch"><div className="workspace-avatar">{setup.company.slice(0,1).toUpperCase()}</div><div><b>{setup.company}</b><small>Personal workspace</small></div><ChevronRight size={15}/></div>

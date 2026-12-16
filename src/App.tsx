@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useState } from "react";
-import { Activity, ArrowRight, Bell, BookOpen, Box, Check, ChevronRight, Code2, Command, Cpu, FolderOpen, Gamepad2, Github, Home, Laptop, Layers3, Monitor, Plus, Rocket, Settings2, ShieldCheck, Smartphone, Sparkles, Terminal, X } from "lucide-react";
+import { Activity, ArrowRight, Bell, BookOpen, Box, Check, ChevronRight, Command, Cpu, Gamepad2, Github, Home, Laptop, Layers3, Monitor, Plus, Settings2, ShieldCheck, Smartphone, Sparkles, Terminal, X } from "lucide-react";
 
 type Setup = { company: string; baseName: string; completed: boolean };
 type Project = { id: number; name: string; family: string; template: string; updated: string };

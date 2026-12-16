@@ -16,7 +16,6 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 20
-          cache: npm
       - name: Check required documentation
         run: |
           files=(README.md AGENTS.md AI_TEAM.md CHATGPT.md chatgpt-prompt.md CONTRIBUTING.md SECURITY.md CHANGELOG.md)

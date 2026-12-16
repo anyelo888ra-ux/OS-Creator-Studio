@@ -171,7 +171,7 @@ export default function ThreeHeadquarters({ company, ownerName, projectCount, on
     sun.shadow.mapSize.set(1024, 1024);
     scene.add(sun);
     const cars: THREE.Group[] = [];
-    const world = buildWorld(scene, zone === "office", cars);
+    buildWorld(scene, zone === "office", cars);
     const target = new THREE.Vector3(0, zone === "office" ? 1.3 : 1.5, zone === "office" ? -0.5 : 0);
     camera.lookAt(target);
     let dragging = false;
